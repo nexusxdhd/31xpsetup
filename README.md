@@ -11,6 +11,16 @@ Replaces the blue text screens of Windows XP Setup with Windows 3.1, the way Win
 This is not a skin. The Windows 3.1 on the Windows 98 CD really runs during XP's text-mode setup, as a
 native NT program, and XP's own `setupdd.sys` does the installing behind it, unmodified.
 
+![The welcome screen: a Windows 3.1 window on the Windows XP Setup background](docs/welcome.png)
+
+## Screenshots
+
+| Copying files | The CD is missing |
+| --- | --- |
+| ![Copying files, with a billboard and progress bar](docs/copying.png) | ![A message box asking for the Windows XP CD](docs/insert-cd.png) |
+| **A file can't be copied** | **Recovery Console, after 3.1 has quit** |
+| ![A gray window with Retry, Quit and Skip File buttons](docs/copy-problem.png) | ![The text-mode Recovery Console after running chkdsk](docs/recovery-console.png) |
+
 ## What it does
 
 - **Clean install:** every setup question is a Windows 3.1 window with mouse support, on XP's own 16-colour
@@ -33,7 +43,7 @@ native NT program, and XP's own `setupdd.sys` does the installing behind it, unm
 
 ## Building
 
-No Microsoft files are included, apart from a small edited `SYSTEM.INI`. You need your own
+No Microsoft program files are included, apart from a small edited `SYSTEM.INI`. You need your own
 **Windows XP Professional SP3** and **Windows 98 Second Edition** CDs. Put these in place first:
 
 | Where | What |
@@ -60,5 +70,5 @@ in `~/tools/ow2`, Python 3 with Pillow, and Git Bash. Then, in this order:
 
 ## Legal
 
-Windows is a trademark of Microsoft. This project is not affiliated with or endorsed by Microsoft. An ISO you
+Windows is a trademark of Microsoft. The screenshots show Microsoft's artwork. This project is not affiliated with or endorsed by Microsoft. An ISO you
 build contains Microsoft's files, so please don't share it.
