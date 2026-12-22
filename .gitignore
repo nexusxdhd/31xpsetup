@@ -1,0 +1,14 @@
+# Only our own source is tracked. Everything else is built, or is Microsoft's
+# and has to come from your own Windows 98 and Windows XP CDs.
+/*
+!/.gitignore
+!/README.md
+!/build.cmd
+!/emu/
+!/fe/
+!/host/
+!/win31/
+!/xp/
+/xp/*
+!/xp/mkiso.sh
+__pycache__/
